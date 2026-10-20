@@ -10,11 +10,11 @@
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Comparing Markdown Writing Apps](https://rootknecht.net/blog/markdown-writing-app-comparison/)
 - [Keep your Git history tidy and clean](https://rootknecht.net/blog/git-fixup/)
 - [Reducing the blast radius of running pi.dev](https://rootknecht.net/blog/using-pi-agent/)
 - [German Language Support](https://rootknecht.net/blog/german/)
 - [Setting up a selfhosted KOReader Sync featuring XTEINK](https://rootknecht.net/blog/kosync-selfhosted-xteink/)
-- [My self-hosted setup in 2026](https://rootknecht.net/blog/self-hosted-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 Find more [here](https://rootknecht.net/blog/)
